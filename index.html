@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Apex Rally - İndir</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #121212;
+      color: #ffffff;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      margin: 0;
+    }
+    .kart {
+      background-color: #1e1e1e;
+      padding: 30px;
+      border-radius: 15px;
+      text-align: center;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.5);
+      max-width: 350px;
+      width: 90%;
+    }
+    .indir-btn {
+      display: inline-block;
+      margin-top: 20px;
+      padding: 15px 30px;
+      background-color: #e63946;
+      color: #ffffff;
+      text-decoration: none;
+      font-weight: bold;
+      border-radius: 8px;
+      font-size: 18px;
+    }
+  </style>
+</head>
+<body>
+  <div class="kart">
+    <h1 id="baslik">Apex Rally</h1>
+    <p id="aciklama">Android cihazınız için en son sürümü hemen indirin.</p>
+    <a href="apex-rally.apk" class="indir-btn" id="indirBtn" download>APK İndir (3.26 MB)</a>
+  </div>
+
+  <script>
+    if (!navigator.language.toLowerCase().startsWith('tr')) {
+      document.documentElement.lang = 'en';
+      document.title = 'Apex Rally - Download';
+      document.getElementById('aciklama').textContent = 'Download the latest version for your Android device now.';
+      document.getElementById('indirBtn').textContent = 'Download APK (3.26 MB)';
+    }
+  </script>
+</body>
+</html>
